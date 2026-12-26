@@ -23,11 +23,11 @@ Parking and public transport in Luxembourg. Live spaces, forecasts, departures a
 
 `SwiftUI` · `.NET` · `Orleans`
 
-### [Quartz Supervisor ↗](https://github.com/nathan5580/QuartzSupervisor)
+### <img src="https://raw.githubusercontent.com/nathan5580/QuartzSupervisor/main/Libraries/QuartzSupervisor.Dashboard/icon.png" width="24" height="24" alt=""> [Quartz Supervisor ↗](https://github.com/nathan5580/QuartzSupervisor)
 
-An embedded, read-only Quartz.NET dashboard for ASP.NET Core applications.
+See what’s running, what failed and what fires next across Quartz.NET 3 and 4 APIs. Control schedules with per-API permissions.
 
-`C#` · `ASP.NET Core` · `Quartz.NET`
+`C#` · `ASP.NET Core` · `Quartz.NET` · `SignalR` · [Explore the dashboard ↗](https://n8.lu/apps/quartz-supervisor/)
 
 ### [.NET Clean Architecture ↗](https://github.com/nathan5580/dotnet-clean-arch-template)
 
